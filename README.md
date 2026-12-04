@@ -22,4 +22,4 @@ fun fact: github-telegram-bot was previously named github-notify-bot. no big cha
 #### github-telegram-bot now
 ![A log now :)](assets/a-log-now.jpg)
 
-a bit of refactoring! much much useful!
+a bit of refactoring! a boost up in useful points!
