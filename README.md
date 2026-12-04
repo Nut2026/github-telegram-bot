@@ -22,4 +22,4 @@ fun fact: github-telegram-bot was previously named github-notify-bot. no big cha
 #### github-telegram-bot now
 ![A log now :)](assets/a-log-now.jpg)
 
-a bit of refactoring! useful points, check! relevance, check! still unsure? check it out [here](https://github.com/Nut2026/nuz-zealous-a-portfolio)!
+a bit of refactoring! useful points, check! relevance, check! still unsure? check that out, [here](https://github.com/Nut2026/nuz-zealous-a-portfolio)!
