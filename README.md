@@ -15,11 +15,11 @@ Don't forget to replace YOUR_BOT_TOKEN from @BotFather and YOUR_NGROK_URL from t
 5. I like to select 'Send me everything' but if you like the bot to send only `push` events, feel free to go with the first option!
 
 #### nostalgia then
-![A history snippet](assets/a-log-then.jpg)
+![A log then!](assets/a-log-then.jpg)
 
 fun fact: github-telegram-bot was previously named github-notify-bot. no big change, right?
 
 #### github-telegram-bot now
-![A history snippet](assets/a-long-now.jpg)
+![A log now :)](assets/a-log-now.jpg)
 
 a bit of refactoring! much much useful!
