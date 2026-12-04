@@ -1,5 +1,6 @@
 """
 This is a very simple GitHub notify bot that runs on FastAPI.
+Push, check suite and check run messages are sent in greater detail.
 You'll need an ngrok server to run it, too.
 
 It's also relatively secure as the bot only responds and sends to ALLOWED_CHAT_IDS and
@@ -181,8 +182,15 @@ async def github_webhook(request: Request):
             message += "\nNo commits included in this push."
 
     elif event == "check_suite":
+        if payload.get("action") != "completed":
+            return {"status": "ignored"}
+
         suite = payload.get("check_suite", {})
-        conclusion = suite.get("conclusion") or "unknown"
+        conclusion = suite.get("conclusion") or ""
+
+        if conclusion not in ("success", "failure"):
+            return {"status": "ignored"}
+
         branch = suite.get("head_branch") or "unknown branch"
         sha = suite.get("head_sha") or ""
 
